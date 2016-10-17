@@ -10,3 +10,5 @@ When `ColonyProcess` is running, it will start 5 more processes that deal with d
 With the exception of `SpawnProcess`, the other processes assumes the existence of a `Storage` with at least 10000 energy in a room. 
 
 Besides the above processes, all mining processes will also be a child of the `ColonyProcess` -- this means that if a `ColonyProcess` is killed, all the mining processes will be killed.
+
+`__("start-colony-process roomName")` to start a ColonyProcess
