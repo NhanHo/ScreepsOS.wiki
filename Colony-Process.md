@@ -1,3 +1,5 @@
+Source code: `src/components/processes/room/colony.ts`
+
 In our code base, a room is called a "colony", and every room will have a `ColonyProcess` that handles all the tasks of keeping the room running.
 
 When `ColonyProcess` is running, it will start 5 more processes that deal with different tasks within a room:
